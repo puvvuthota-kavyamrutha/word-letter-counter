@@ -1,0 +1,45 @@
+.app {
+  text-align: center;
+  margin-top: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+textarea {
+  width: 70%;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #aaa;
+  outline: none;
+  margin-bottom: 20px;
+}
+
+textarea:focus {
+  border-color: #007bff;
+}
+
+.results {
+  font-size: 1.2rem;
+  color: #444;
+}
+.clear-btn {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.clear-btn:hover {
+  background-color: #cc0000;
+}
